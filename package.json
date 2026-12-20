@@ -14,5 +14,8 @@
   "repository": {
     "type": "git",
     "url": "git remote add origin https://github.com/Obulre/namaste-react1.git"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
   }
 }
